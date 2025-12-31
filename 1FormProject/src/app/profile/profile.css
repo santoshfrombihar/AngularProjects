@@ -1,0 +1,19 @@
+.profilediv {
+  width: 200px;
+  padding: 40px;
+  background-color: rgb(244, 219, 205);
+  border: 4px dashed rgb(123, 69, 69);
+
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+input{
+    padding: 10px;
+    border: 1px solid black;
+    border-radius: 10px;
+    text-align: center;
+    margin-bottom: 15px; 
+}
